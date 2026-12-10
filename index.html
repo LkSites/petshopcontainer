@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop Container | Banho, Tosa & Loja</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo-link">
+                <img src="petshopcontainer.jpg" alt="Logo Pet Shop Container" class="logo-img">
+                <div class="logo-text">
+                    <span>PET SHOP</span>
+                    <strong>CONTAINER</strong>
+                </div>
+            </a>
+
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#sobre" class="nav-link">Sobre Nós</a>
+                <a href="#servicos" class="nav-link">Banho & Tosa</a>
+                <a href="#loja" class="nav-link">Loja</a>
+                <a href="#contato" class="nav-link">Contato</a>
+            </nav>
+
+            <div class="header-actions">
+                <button class="cart-btn" id="open-cart" aria-label="Abrir carrinho">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Seção Hero / Banner Principal -->
+    <section id="inicio" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="badge-tag"><i class="fas fa-heart"></i> Amor e Cuidado em Cada Detalhe</span>
+                <h1>Seu melhor amigo merece o carinho do <span>Pet Shop Container</span></h1>
+                <p>Especialistas em Banho & Tosa com ambiente acolhedor, seguro e produtos selecionados para o bem-estar de cães e gatos.</p>
+                <div class="hero-buttons">
+                    <a href="#servicos" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Agendar Banho & Tosa</a>
+                    <a href="#loja" class="btn btn-outline">Conhecer a Loja</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <img src="https://images.unsplash.com/photo-1583511655857-d19b40a7a54e?auto=format&fit=crop&w=800&q=80" alt="Cachorro feliz após banho e tosa" class="hero-main-img">
+                <div class="floating-logo-card">
+                    <img src="petshopcontainer.jpg" alt="Selo Pet Shop Container">
+                    <div>
+                        <strong>Qualidade Garantida</strong>
+                        <span>Cães & Gatos</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre Nós -->
+    <section id="sobre" class="about section-padding">
+        <div class="container about-grid">
+            <div class="about-images">
+                <img src="https://images.unsplash.com/photo-1516734212186-a967f81ad0d7?auto=format&fit=crop&w=700&q=80" alt="Profissional cuidando de cachorro no banho" class="about-img">
+            </div>
+            <div class="about-text">
+                <span class="section-subtitle">Sobre Nós</span>
+                <h2>Um espaço moderno, sustentável e cheio de afeto</h2>
+                <p>O <strong>Pet Shop Container</strong> nasceu com a proposta de unir praticidade, estética moderna e tratamento humanizado para os animais de estimação.</p>
+                <p>Nossa estrutura foi planejada para oferecer conforto térmico, higiene rigorosa e zero estresse durante o banho, a tosa e as compras.</p>
+                <ul class="about-features">
+                    <li><i class="fas fa-check-circle"></i> Produtos hipoalergênicos e linhas profissionais</li>
+                    <li><i class="fas fa-check-circle"></i> Equipe apaixonada e treinada para manejo gentil</li>
+                    <li><i class="fas fa-check-circle"></i> Ambiente climatizado e monitorado</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Banho & Tosa -->
+    <section id="servicos" class="services section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Estética & Bem-Estar</span>
+                <h2>Nossos Serviços de Banho e Tosa</h2>
+                <p>Escolha o cuidado ideal para manter a saúde da pele, pelagem e higiene do seu pet sempre em dia.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-img-box">
+                        <img src="https://images.unsplash.com/photo-1596492784531-6e6eb5ea9993?auto=format&fit=crop&w=600&q=80" alt="Banho Completo">
+                    </div>
+                    <div class="service-body">
+                        <h3>Banho Relaxante</h3>
+                        <p>Banho com água morna, shampoos neutros ou específicos para cada pelagem, limpeza de ouvidos e corte de unhas.</p>
+                        <button class="btn btn-secondary agendar-btn" data-servico="Banho Relaxante">Agendar Horário</button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img-box">
+                        <img src="https://images.unsplash.com/photo-1535930891776-0c2dfb7fda1a?auto=format&fit=crop&w=600&q=80" alt="Tosa na Tesoura e Máquina">
+                    </div>
+                    <div class="service-body">
+                        <h3>Tosa Higiênica & Completa</h3>
+                        <p>Tosa na máquina, na tesoura ou padrão da raça, garantindo frescor, conforto e um visual impecável para o seu pet.</p>
+                        <button class="btn btn-secondary agendar-btn" data-servico="Tosa Higiênica & Completa">Agendar Horário</button>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img-box">
+                        <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?auto=format&fit=crop&w=600&q=80" alt="Banho Especial para Gatos">
+                    </div>
+                    <div class="service-body">
+                        <h3>Atendimento Especial Felinos</h3>
+                        <p>Horários reservados e manejo calmo adaptado especialmente para o bem-estar e segurança dos gatos.</p>
+                        <button class="btn btn-secondary agendar-btn" data-servico="Atendimento Especial Felinos">Agendar Horário</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Loja Virtual -->
+    <section id="loja" class="shop section-padding">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Pet Shop Online</span>
+                <h2>Loja Pet Shop Container</h2>
+                <p>Adicione os produtos favoritos do seu pet à sacola e finalize seu pedido diretamente pelo WhatsApp.</p>
+            </div>
+
+            <!-- Filtros da Loja -->
+            <div class="shop-filters">
+                <button class="filter-btn active" data-category="todos">Todos</button>
+                <button class="filter-btn" data-category="racoes">Rações & Petiscos</button>
+                <button class="filter-btn" data-category="brinquedos">Brinquedos</button>
+                <button class="filter-btn" data-category="higiene">Higiene & Cuidados</button>
+                <button class="filter-btn" data-category="acessorios">Acessórios</button>
+            </div>
+
+            <!-- Grid de Produtos (Renderizado via JS) -->
+            <div class="products-grid" id="products-grid"></div>
+        </div>
+    </section>
+
+    <!-- Rodapé / Contato -->
+    <footer id="contato" class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <img src="petshopcontainer.jpg" alt="Logo Pet Shop Container" class="footer-logo">
+                <p>Cuidado completo, banho, tosa e os melhores produtos para cães e gatos com todo o carinho que eles merecem.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Navegação</h4>
+                <ul>
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#servicos">Banho & Tosa</a></li>
+                    <li><a href="#loja">Loja Virtual</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Atendimento & Contato</h4>
+                <p><i class="fas fa-clock"></i> Seg a Sáb: 08h30 às 18h30</p>
+                <p><i class="fas fa-map-marker-alt"></i> Endereço da sua loja aqui</p>
+                <p><i class="fab fa-whatsapp"></i> (00) 99999-9999</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Pet Shop Container - Banho e Tosa. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Carrinho Lateral (Drawer) -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3><i class="fas fa-shopping-bag"></i> Sua Sacola</h3>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <!-- Itens inseridos via JS -->
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total-row">
+                <span>Total:</span>
+                <strong id="cart-total">R$ 0,00</strong>
+            </div>
+            <button class="btn btn-primary btn-block" id="checkout-btn">
+                <i class="fab fa-whatsapp"></i> Finalizar Pedido no WhatsApp
+            </button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
